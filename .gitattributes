@@ -1,0 +1,2 @@
+tests/fixtures/*.colpic -text
+src/atlas.b64 -text
